@@ -293,6 +293,6 @@ This makes it easy to follow the reasoning.
 
 Variable names are clear.
 
-For example we use `daily_pnl_by_account` and `leverage_segment`.
+For example we use daily_pnl_by_account and leverage_segment.
 
 This aligns with the focus, on clarity, reasoning and reproducibility.
